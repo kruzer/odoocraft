@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': "Customer list (tree) view in the sale module", 
-    'version': '15.0.0.99.15',
+    'version': '17.0.1.0.0',
     'category': 'Sales',
     'depends': ['sale'],
     'license': 'AGPL-3',

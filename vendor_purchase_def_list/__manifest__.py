@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': "Vendor list (tree) view in the purchase module", 
-    'version': '15.0.0.99.14',
+    'version': '17.0.1.0.0',
     'category': 'Purchases',
     'depends': ['purchase'],
     'license': 'AGPL-3',
