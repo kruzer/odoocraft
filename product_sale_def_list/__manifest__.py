@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': "Product list (tree) view in the sale module", 
-    'version': '15.0.0.99.14',
+    'version': '16.0.1.0.0',
     'category': 'Sales',
     'depends': ['sale'],
     'license': 'AGPL-3',
