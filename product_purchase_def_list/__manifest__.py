@@ -12,7 +12,8 @@ Changes default view of product to a list (tree) in the Purchase module
     """,
     'installable': True,
     'auto_install': False,
-    'author': "odoocraft.com",
+    'author': "Labnot",
+    'website': "https://labnot.com/odoo/",
     
     
     'images': [
