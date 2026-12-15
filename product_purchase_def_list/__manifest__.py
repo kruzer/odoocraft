@@ -17,7 +17,7 @@ Changes default view of product to a list (tree) in the Purchase module
     
     
     'images': [
-        'images/main_screenshot.png',
+        'images/main_screenshot.gif',
         ],
     'data': [
         'views/views.xml',
